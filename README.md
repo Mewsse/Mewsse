@@ -2,7 +2,7 @@
 
 ### A friendly blue wolfdog doing server stuff or code when they can.
 
-I don't do a lot on github, but you can check some of my shitty code on my [gitea instance](https://mewsse.zip/mewsse]), or check [my website](https://mewsse.pet/) if you want!
+I don't do a lot on github, but you can check some of my shitty code on my [gitea instance](https://code.dataslut.pet/mewsse), or check [my website](https://mewsse.pet/) if you want!
 
 ***bark***
 
